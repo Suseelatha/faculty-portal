@@ -1,0 +1,168 @@
+{
+  "u3": {
+    "title": "Unit III: Multiple Integrals",
+    "pdf_link": "UNIT-III/UNIT-III_QUESTION_BANK.pdf",
+    "questions": [
+      {
+        "q": "Evaluate \\(\\displaystyle \\int_{-1}^{2}\\int_{x^2}^{x+2}dy\\,dx\\).",
+        "options": [
+          "\\(\\frac{9}{2}\\)",
+          "\\(\\frac{9}{4}\\)",
+          "\\(\\frac{3}{2}\\)",
+          "\\(\\frac{3}{4}\\)"
+        ],
+        "answer": "\\(\\frac{9}{2}\\)"
+      },
+      {
+        "q": "Evaluate \\(\\displaystyle \\int_0^1\\int_0^1\\int_0^1 e^{x+y+z}\\,dx\\,dy\\,dz\\).",
+        "options": [
+          "\\((e-1)^2\\)",
+          "\\(e-1\\)",
+          "\\((e-1)^3\\)",
+          "\\(3(e-1)\\)"
+        ],
+        "answer": "\\((e-1)^3\\)"
+      },
+      {
+        "q": "Reverse the order of integration in \\(\\displaystyle \\int_0^1\\int_1^{e^x}dy\\,dx\\). Which is the equivalent iterated integral?",
+        "options": [
+          "\\(\\displaystyle \\int_0^1\\int_1^{e^x}dx\\,dy\\)",
+          "\\(\\displaystyle \\int_1^e\\int_{\\log y}^{1}dx\\,dy\\)",
+          "\\(\\displaystyle \\int_e^1\\int_1^{\\log y}dx\\,dy\\)",
+          "None of these"
+        ],
+        "answer": "\\(\\displaystyle \\int_1^e\\int_{\\log y}^{1}dx\\,dy\\)"
+      },
+      {
+        "q": "Evaluate \\(\\displaystyle \\iint_R xy\\,dx\\,dy\\), where \\(R\\) is bounded by the \\(x\\)-axis, the line \\(x=2a\\), and the parabola \\(x^2=4ay\\).",
+        "options": [
+          "\\(\\frac{a^2}{3}\\)",
+          "\\(\\frac{a^2}{8}\\)",
+          "\\(\\frac{a^4}{3}\\)",
+          "None of these"
+        ],
+        "answer": "\\(\\frac{a^4}{3}\\)"
+      },
+      {
+        "q": "Evaluate \\(\\displaystyle \\int_0^1\\int_0^2\\int_1^2 x^2yz\\,dz\\,dy\\,dx\\).",
+        "options": [
+          "\\(\frac{1}{2}\\)",
+          "\\(\\frac{1}{4}\\)",
+          "1",
+          "\\(\\frac{3}{2}\\)"
+        ],
+        "answer": "1"
+      },
+      {
+        "q": "Evaluate \\(\\displaystyle \\iiint_V (x^2+y^2+z^2)\\,dz\\,dy\\,dx\\), where \\(V\\) is the cube \\(0\\leq x,y,z\\leq a\\).",
+        "options": [
+          "\\(\\frac{a^5}{5}\\)",
+          "\\(\\frac{a^5}{25}\\)",
+          "\\(a^5\\)",
+          "\\(\\left(\\frac{a}{5}\\right)^5\\)"
+        ],
+        "answer": "\\(a^5\\)"
+      },
+      {
+        "q": "Evaluate \\(\\displaystyle \\iint_R \\frac{xy}{\\sqrt{1-y^2}}\\,dx\\,dy\\), where \\(R\\) is the positive quadrant inside \\(x^2+y^2=1\\).",
+        "options": [
+          "\\(\\frac{1}{6}\\)",
+          "\\(\\frac{2}{3}\\)",
+          "\\(\\frac{5}{6}\\)",
+          "None of these"
+        ],
+        "answer": "\\(\\frac{1}{6}\\)"
+      },
+      {
+        "q": "Evaluate \\(\\displaystyle \\int_0^1 dx\\int_0^x e^{y/x}\\,dy\\).",
+        "options": [
+          "\\(e-1\\)",
+          "\\(\\frac{1}{2}(e-1)\\)",
+          "\\(\\frac{1}{3}(e-1)\\)",
+          "None of these"
+        ],
+        "answer": "\\(\\frac{1}{2}(e-1)\\)"
+      },
+      {
+        "q": "Evaluate \\(\\displaystyle \\int_0^1\\int_x^{\\sqrt{x}}xy\\,dy\\,dx\\).",
+        "options": [
+          "\\(\\frac{1}{8}\\)",
+          "\\(\\frac{1}{16}\\)",
+          "\\(\\frac{1}{24}\\)",
+          "None of these"
+        ],
+        "answer": "\\(\\frac{1}{24}\\)"
+      },
+      {
+        "q": "Evaluate \\(\\displaystyle \\int_0^\\infty\\int_0^\\infty e^{-(x^2+y^2)}\\,dx\\,dy\\).",
+        "options": [
+          "\\(\\frac{\\pi}{4}\\)",
+          "\\(\\frac{\\pi}{2}\\)",
+          "0",
+          "\\(\\frac{\\pi}{6}\\)"
+        ],
+        "answer": "\\(\\frac{\\pi}{4}\\)"
+      },
+      {
+        "q": "In polar coordinates, which expression represents \\(\\displaystyle \\int_0^\\infty\\int_0^\\infty e^{-(x^2+y^2)}\\,dx\\,dy\\)?",
+        "options": [
+          "\\(\\displaystyle \\int_0^{\\pi/2}\\int_0^\\infty e^{-r^2}\\,dr\\,d\\theta\\)",
+          "\\(\\displaystyle \\int_0^{\\pi/4}\\int_0^\\infty e^{-r}r\\,dr\\,d\\theta\\)",
+          "\\(\\displaystyle \\int_0^{\\pi/2}\\int_0^\\infty e^{-r^2}r\\,dr\\,d\\theta\\)",
+          "\\(\\displaystyle \\int_0^{\\pi/2}\\int_0^\\infty e^{-r}\\,dr\\,d\\theta\\)"
+        ],
+        "answer": "\\(\\displaystyle \\int_0^{\\pi/2}\\int_0^\\infty e^{-r^2}r\\,dr\\,d\\theta\\)"
+      },
+      {
+        "q": "Evaluate \\(\\displaystyle \\iint_R xy\\,dx\\,dy\\), where \\(R\\) is the positive quadrant inside the circle \\(x^2+y^2=a^2\\).",
+        "options": [
+          "\\(\\frac{a^2}{8}\\)",
+          "\\(\\frac{a^3}{8}\\)",
+          "\\(\\frac{a^4}{8}\\)",
+          "\\(\\frac{a^4}{2}\\)"
+        ],
+        "answer": "\\(\\frac{a^4}{8}\\)"
+      },
+      {
+        "q": "Evaluate \\(\\displaystyle \\iint_R x^2y^3\\,dx\\,dy\\), where \\(R\\) is the rectangle \\(0\\leq x\\leq1,\\;0\\leq y\\leq3\\).",
+        "options": [
+          "\\(\\frac{27}{4}\\)",
+          "\\(\\frac{27}{8}\\)",
+          "\\(\\frac{29}{4}\\)",
+          "\\(\\frac{29}{8}\\)"
+        ],
+        "answer": "\\(\\frac{27}{4}\\)"
+      },
+      {
+        "q": "Find the area enclosed by the parabola \\(y=x^2+1\\) and the straight line \\(x+y=3\\). [GATE 2016 (CE)]",
+        "options": [
+          "\\(\\frac{59}{6}\\)",
+          "\\(\\frac{9}{2}\\)",
+          "\\(\\frac{10}{3}\\)",
+          "\\(\\frac{7}{6}\\)"
+        ],
+        "answer": "\\(\\frac{9}{2}\\)"
+      },
+      {
+        "q": "Find the area of the ellipse \\(\\displaystyle \\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1\\). [GATE 2020 (CE-Set 1)]",
+        "options": [
+          "\\(\\frac{\\pi ab}{4}\\)",
+          "\\(\\frac{4\\pi ab}{3}\\)",
+          "\\(\\frac{\\pi ab}{2}\\)",
+          "\\(\\pi ab\\)"
+        ],
+        "answer": "\\(\\pi ab\\)"
+      },
+      {
+        "q": "Evaluate \\(\\displaystyle \\int_0^{\\pi/2}\\int_0^{\\cos\\theta}r\\sin\\theta\\,dr\\,d\\theta\\). [GATE 2021 (ME-Set 2)]",
+        "options": [
+          "0",
+          "\\(\\frac{1}{6}\\)",
+          "\\(\\frac{4}{3}\\)",
+          "\\(\\pi\\)"
+        ],
+        "answer": "\\(\\frac{1}{6}\\)"
+      }
+    ]
+  }
+}
